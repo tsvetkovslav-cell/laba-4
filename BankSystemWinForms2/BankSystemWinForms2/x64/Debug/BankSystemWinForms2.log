@@ -1,0 +1,38 @@
+﻿  BankClasses.cpp
+  Form1.cpp
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(18,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Form1.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(19,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Form1.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+  Form2.cpp
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(18,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Form2.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(19,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Form2.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+  Program.cpp
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(18,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Program.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\Form2.h(19,14): warning C4677: Form2: сигнатура члена, не являющегося частным, содержит частный тип сборки "Bank"
+  (компиляция исходного файла "Program.cpp")
+      D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\BankClasses.h(38,11):
+       см. объявление "Bank"
+  
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Создание кода...
+  BankClasses.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  BankSystemWinForms2.vcxproj -> D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.exe

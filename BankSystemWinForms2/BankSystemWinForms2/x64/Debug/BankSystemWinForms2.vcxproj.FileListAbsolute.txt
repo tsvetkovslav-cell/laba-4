@@ -1,0 +1,21 @@
+D:\прога\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+D:\прога\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+D:\прога\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+E:\аип\3\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+E:\аип\3\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+E:\аип\3\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+C:\Users\Ярослав\Desktop\45\4\2\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+C:\Users\Ярослав\Desktop\45\4\2\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+C:\Users\Ярослав\Desktop\45\4\2\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+C:\Users\Ярослав\Desktop\бэк\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+C:\Users\Ярослав\Desktop\бэк\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+C:\Users\Ярослав\Desktop\бэк\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+C:\Users\Ярослав\Desktop\бэк — копия — копия\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+C:\Users\Ярослав\Desktop\бэк — копия — копия\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+C:\Users\Ярослав\Desktop\бэк — копия — копия\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+E:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+E:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+E:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.AssemblyReference.cache
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.Form1.resources
+D:\аип\3\BankSystemWinForms2\+\BankSystemWinForms2\BankSystemWinForms2\x64\Debug\BankSystemWinForms2.vcxproj.GenerateResource.cache
